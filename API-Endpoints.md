@@ -18,7 +18,7 @@
 ### Response
 * Success/Fail message
 
-## Get Story (`POST /stories/<id>`)
+## Get Story (`GET /stories/<id>`)
 ### Parameters (options)
 * options:
   * tree (bool): If true, return a tree data structure of all of the nodes underneath.
