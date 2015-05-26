@@ -1,6 +1,6 @@
 | Action          | Endpoint          | Request Type |
 |-----------------|-------------------|--------------|
-| 1. Add Story    | `/stories/<id>`   | POST         |
+| 1. Add Story    | `/stories/`   | POST         |
 | 2. Delete Story | `/stories/<id>`   | DELETE       |
 | 3. Update Story | `/stories/<id>`   | PATCH        |
 | 4. Get Stories  | `/stories/<id>`   | POST         |
