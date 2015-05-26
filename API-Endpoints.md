@@ -10,8 +10,9 @@
 ## Add Story (`POST /stories/`)
 ### Parameters
 * parent (int): Send the ID of the parent node that this story is branching from.
-* metadata:
-  * story (string): Send the snippet of text.
+* title (string): Send the title of the snippet.
+* story (string): Send the snippet of text.
+* metadata: 
   * author (id): Send the username of the author
   * tags (string list)
 ### Response
