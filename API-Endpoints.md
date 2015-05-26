@@ -19,9 +19,8 @@
 * Success/Fail message
 
 ## Get Story (`GET /stories/<id>`)
-### Parameters (options)
-* options:
-  * tree (bool): If true, return a tree data structure of all of the nodes underneath.
+### Parameters
+* tree (bool): If true, return a tree data structure of all of the nodes underneath.
 ### Response
 * story (string): Return single node or entire tree underneath requested node.
 * metadata:
