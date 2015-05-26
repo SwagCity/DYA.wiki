@@ -7,7 +7,7 @@
 | 5. Search Story | `/stories/search` | POST         |
 
 # Working with Documents
-## Add Story (`POST /stories/<id>`)
+## Add Story (`POST /stories/`)
 ### Parameters
 * parent (int): Send the ID of the parent node that this story is branching from.
 * metadata:
