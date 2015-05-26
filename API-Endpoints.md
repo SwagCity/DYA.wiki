@@ -1,9 +1,9 @@
 | Action          | Endpoint          | Request Type |
 |-----------------|-------------------|--------------|
-| 1. Add Story    | `/stories/`   | POST         |
+| 1. Add Story    | `/stories/`       | POST         |
 | 2. Delete Story | `/stories/<id>`   | DELETE       |
 | 3. Update Story | `/stories/<id>`   | PATCH        |
-| 4. Get Stories  | `/stories/<id>`   | POST         |
+| 4. Get Stories  | `/stories/<id>`   | GET          |
 | 5. Search Story | `/stories/search` | POST         |
 
 # Working with Documents
