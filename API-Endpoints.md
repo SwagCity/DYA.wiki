@@ -30,7 +30,7 @@
 ## Update Stories (`PATCH /stories/<id>`)
 ### Paratmeters
 * parent (string): Send the ID of the parent that the node is branching from
-* metadata:
+* params:
   * story (string): send the snippet of text.
   * author (string): send the username of the author
   * tags (string list)
