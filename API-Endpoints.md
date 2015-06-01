@@ -14,7 +14,8 @@
 * parent (int): Send the ID of the parent node that this node is branching from.
 * meta (dictionary {"author", "tags"}):
   * author (string): Send the username of the author
-  * tags (array of strings): Relevant tags  
+  * tags (array of strings): Relevant tags    
+
 ### Response
 * ID of the created node (int)  
 
@@ -25,7 +26,8 @@
 * mongodb document (dictionary) containing the story {"_id","title","text","parent","children","author","time","tags"}  
 
 ### db.s_getall()
-No parameters
+No parameters  
+
 ### Response
 * list of mongodb documents (dictionary) containing all stories that HAVE NO PARENTS {"_id","title","text","parent","children","author","time","tags"}    
 
@@ -39,6 +41,7 @@ _fields to be unchanged should be left as None, except meta, which should be an 
 * meta (dictionary {"author", "tags"}):
   * author (string): Send the username of the author
   * tags (array of strings): Relevant tags  
+
 ### Response
 * None
 
@@ -51,5 +54,6 @@ _fields to be unchanged should be left as None, except meta, which should be an 
   * timeframe (?)
 * options
   * max (int): The max number of stories to send back _not yet implemented_  
+
 ### Response  
 * results (list of nodes): list of mongodb documents (dictionary) containing queried stories
