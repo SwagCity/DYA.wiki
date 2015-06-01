@@ -50,6 +50,6 @@ _fields to be unchanged should be left as None, except meta, which should be an 
   * tags (list of strings): A list of the search tags.
   * timeframe (?)
 * options
-  * max (int): The max number of stories to send back _not yet implemented_
+  * max (int): The max number of stories to send back _not yet implemented_  
 ### Response  
 * results (list of nodes): list of mongodb documents (dictionary) containing queried stories
