@@ -20,32 +20,36 @@
 
 ## Get Story (`GET /stories/<id>`)
 ### db.s_get(i)
-* i (int): ID of the node
+* i (int): ID of the node  
 ### Response
-* mongodb document (dictionary) containing the story {"_id","title","text","parent","meta","children"}  
+* mongodb document (dictionary) containing the story {"_id","title","text","parent","children","author","time","tags"}  
 
 ### db.s_getall()
 No parameters
 ### Response
-* list of mongodb documents (dictionary) containing all stories that HAVE NO PARENTS {"_id","title","text","parent","meta","children"}  
+* list of mongodb documents (dictionary) containing all stories that HAVE NO PARENTS {"_id","title","text","parent","children","author","time","tags"}    
 
 ## Update Stories (`PATCH /stories/<id>`)
-### Paratmeters
-* parent (string): Send the ID of the parent that the node is branching from
-* params:
-  * story (string): send the snippet of text.
-  * author (string): send the username of the author
-  * tags (string list)
+### db.s_edit(i, title, text, parent, meta)   
+_fields to be unchanged should be left as None, except meta, which should be an empty list: []_
+* i (int): ID of the node  
+* title (string): the title of the snippet.
+* text (string): the snippet of text.
+* parent (int): the ID of the parent node that this node is branching from.
+* meta (dictionary {"author", "tags"}):
+  * author (string): Send the username of the author
+  * tags (array of strings): Relevant tags  
 ### Response
-* Success/Fail Message
+* None
 
 ## Search Stories (`POST /stories/search`)
-### Parameters
-* query
+### db.s_search(term, context)  
+* term (string): Search query 
+* context (string): The document field to be searched: "title", "author", "text", "tags"
   * authors (list of strings): A list of the authors by username.
   * tags (list of strings): A list of the search tags.
   * timeframe (?)
 * options
-  * max (int): The max number of stories to send back
-### Response
-* results (list of nodes): The list of matched nodes.
+  * max (int): The max number of stories to send back _not yet implemented_
+### Response  
+* results (list of nodes): list of mongodb documents (dictionary) containing queried stories
