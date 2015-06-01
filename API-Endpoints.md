@@ -8,15 +8,16 @@
 
 # Working with Documents
 ## Add Story (`POST /stories/`)
-### Parameters
-* parent (int): Send the ID of the parent node that this story is branching from.
+### Parameters: 
+### db.s_add(title, text, parentID, meta)
 * title (string): Send the title of the snippet.
-* story (string): Send the snippet of text.
-* metadata: 
-  * author (id): Send the username of the author
-  * tags (string list)
+* text (string): Send the snippet of text.
+* parentID (int): Send the ID of the parent node that this node is branching from.
+* meta (dictionary {"author", "tags"}):
+  * author (string): Send the username of the author
+  * tags (array of strings): Relevant tags
 ### Response
-* Success/Fail message
+* ID of the created node (int)
 
 ## Get Story (`GET /stories/<id>`)
 ### Parameters
