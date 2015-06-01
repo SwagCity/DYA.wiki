@@ -14,7 +14,7 @@
 * parent (int): Send the ID of the parent node that this node is branching from.
 * meta (dictionary {"author", "tags"}):
   * author (string): Send the username of the author
-  * tags (array of strings): Relevant tags
+  * tags (array of strings): Relevant tags  
 ### Response
 * ID of the created node (int)  
 
