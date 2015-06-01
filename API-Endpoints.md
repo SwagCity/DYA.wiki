@@ -8,25 +8,26 @@
 
 # Working with Documents
 ## Add Story (`POST /stories/`)
-### Parameters: 
-### db.s_add(title, text, parentID, meta)
+### db.s_add(title, text, parent, meta)
 * title (string): Send the title of the snippet.
 * text (string): Send the snippet of text.
-* parentID (int): Send the ID of the parent node that this node is branching from.
+* parent (int): Send the ID of the parent node that this node is branching from.
 * meta (dictionary {"author", "tags"}):
   * author (string): Send the username of the author
   * tags (array of strings): Relevant tags
 ### Response
-* ID of the created node (int)
+* ID of the created node (int)  
 
 ## Get Story (`GET /stories/<id>`)
-### Parameters
-* tree (bool): If true, return a tree data structure of all of the nodes underneath.
+### db.s_get(i)
+* i (int): ID of the node
 ### Response
-* story (string): Return single node or entire tree underneath requested node.
-* metadata:
-  * author (string)
-  * last edited (string)
+* mongodb document (dictionary) containing the story {"_id","title","text","parent","meta","children"}  
+
+### db.s_getall()
+No parameters
+### Response
+* list of mongodb documents (dictionary) containing all stories that HAVE NO PARENTS {"_id","title","text","parent","meta","children"}  
 
 ## Update Stories (`PATCH /stories/<id>`)
 ### Paratmeters
