@@ -22,6 +22,7 @@
 ## Get Story (`GET /stories/<id>`)
 ### db.s_get(i)
 * i (int): ID of the node  
+
 ### Response
 * mongodb document (dictionary) containing the story {"_id","title","text","parent","children","author","time","tags"}  
 
